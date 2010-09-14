@@ -13,3 +13,4 @@
 | "Megaman Engine for Game Maker":http://www.youtube.com/watch?v=mtyZ_1VTR5Q | "RecFreeMedia":http://www.youtube.com/user/RecFreeMedia | ? | GameMaker |
 | "Megaman Ignition":http://www.youtube.com/user/snikkab0 | snikkab0 | ? | Multimedia Fusion 2 |
 | "Megaman Fangame":http://www.youtube.com/watch?v=WnrqqFiTgaE | "djrelllik":http://www.youtube.com/user/djrelllik | ? | GameMaker |
+| "Mega Man Returns":http://www.youtube.com/watch?v=cDhvs8aeGkY | "RobotPilot1138":http://www.youtube.com/user/RobotPilot1138 | ? | GameMaker |
