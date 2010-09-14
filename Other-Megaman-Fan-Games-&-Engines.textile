@@ -2,11 +2,11 @@
 |"Megaman Rocks":http://sites.google.com/site/ericdavidruth/game-megamanrocks| Eric Ruth | Complete(?) | ? |
 | "SuperDanny 2":http://blyka.legends-station.com/ | Blyka | Incomplete (but author has other complete games) | GameMaker |
 | "Mega Man Eternal":http://www.youtube.com/user/Entertainmentwf | "Daniel Page":http://www.pagewizardgames.com/ | Incomplete (but demos look promising) | ? |
-| "The Mega Man Project":http://gcnmario.free.fr/  | N64Mario  | Discontinued(?) | Multimedia Fusion 2 |
+| "The Mega Man Project":http://gcnmario.free.fr/  | "N64Mario":http://www.youtube.com/user/N64Mario | Discontinued(?) | Multimedia Fusion 2 |
 | "MegaMan Unlimited":http://www.youtube.com/user/MegaPhilX | "MegaPhilX":http://megaphilx.com/ | Incomplete (but based on N64Mario's discontinued engine?) | Multimedia Fusion 2 |
-| "Megaman Custom Engine":http://www.youtube.com/user/Kurofox4444 | Kurofox4444 | ? | GameMaker |
-| "devmas's Megaman Engine":http://www.youtube.com/user/devmas | devmans | ? | GameMaker |
-| "Megaman Engine":http://www.youtube.com/user/Fleskhjerta | Fleskhjerta | ? | GameMaker |
+| "Megaman Custom Engine":http://www.youtube.com/watch?v=40bgd-pyxiU | "Kurofox4444":http://www.youtube.com/user/Kurofox4444 | ? | GameMaker |
+| "devmas's Megaman Engine":http://www.youtube.com/watch?v=UOMk8z5NT9E | "devmas":http://www.youtube.com/user/devmas | ? | GameMaker |
+| "Megaman Engine":http://www.youtube.com/watch?v=w4dQyh0pF3U | "Fleskhjerta":http://www.youtube.com/user/Fleskhjerta | ? | GameMaker |
 | "Mega Man X Engine":http://www.youtube.com/watch?v=3H-qES_JALo | "GameDragon2k":http://www.youtube.com/user/GameDragon2k | ? | Multimedia Fusion 2 |
 | "Game Maker Megaman X Engine":http://www.youtube.com/watch?v=luJb2BJb1nQ | "Xoediac":http://www.youtube.com/user/Xoediac | Discontinued | GameMaker |
 | "Game Maker Megaman Engine":http://www.youtube.com/watch?v=E3HgyvXCbVI| "willfex91":http://www.youtube.com/user/willfex91 | ? | GameMaker |
