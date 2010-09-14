@@ -12,3 +12,4 @@
 | "Game Maker Megaman Engine":http://www.youtube.com/user/willfex91| willfex91 | ? | GameMaker |
 | "Megaman Engine for Game Maker":http://www.youtube.com/user/RecFreeMedia | RecFreeMedia | ? | GameMaker |
 | "Megaman Ignition":http://www.youtube.com/user/snikkab0 | snikkab0 | ? | Multimedia Fusion 2 |
+| "Megaman Fangame":http://www.youtube.com/watch?v=WnrqqFiTgaE | "djrelllik":http://www.youtube.com/user/djrelllik | ? | GameMaker |
