@@ -5,3 +5,4 @@
 | "devmas's Megaman Engine":http://www.youtube.com/user/devmas | devmans | ? | GameMaker |
 | "Megaman Engine":http://www.youtube.com/user/Fleskhjerta | Fleskhjerta | ? | GameMaker |
 | "Mega Man X Engine":http://www.youtube.com/user/GameDragon2k | GameDragon2k | ? | Multimedia Fusion 2 |
+| "SuperDanny 2":http://blyka.legends-station.com/ | Blyka | Uncomplete (but author has other complete games) | GameMaker | 
