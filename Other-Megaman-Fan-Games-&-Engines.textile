@@ -1,3 +1,3 @@
-| Name | Author | Status | Based On |
-|"Megaman Rocks":http://sites.google.com/site/ericdavidruth/game-megamanrocks| Eric Ruth | Complete(?) |
-| "The Mega Man Project":http://gcnmario.free.fr/  | N64Mario  | Discontinued(?) |
+| Name | Author | Status | Developed With |
+|"Megaman Rocks":http://sites.google.com/site/ericdavidruth/game-megamanrocks| Eric Ruth | Complete(?) | ? |
+| "The Mega Man Project":http://gcnmario.free.fr/  | N64Mario  | Discontinued(?) | Multimedia Fusion 2 |
