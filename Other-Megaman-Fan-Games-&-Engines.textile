@@ -1,6 +1,7 @@
 | Name | Author | Status | Developed With |
 |"Megaman Rocks":http://sites.google.com/site/ericdavidruth/game-megamanrocks| Eric Ruth | Complete(?) | ? |
 | "SuperDanny 2":http://blyka.legends-station.com/ | Blyka | Incomplete (but author has other complete games) | GameMaker |
+| "Mega Man Eternal":http://www.youtube.com/user/Entertainmentwf | "Daniel Page":http://www.pagewizardgames.com/ | Incomplete (but demos look promising) | ? |
 | "The Mega Man Project":http://gcnmario.free.fr/  | N64Mario  | Discontinued(?) | Multimedia Fusion 2 |
 | "MegaMan Unlimited":http://www.youtube.com/user/MegaPhilX | "MegaPhilX":http://megaphilx.com/ | Incomplete (but based on N64Mario's discontinued engine?) | Multimedia Fusion 2 |
 | "Megaman Custom Engine":http://www.youtube.com/user/Kurofox4444 | Kurofox4444 | ? | GameMaker |
