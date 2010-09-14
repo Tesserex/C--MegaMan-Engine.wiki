@@ -7,3 +7,4 @@
 | "Mega Man X Engine":http://www.youtube.com/user/GameDragon2k | GameDragon2k | ? | Multimedia Fusion 2 |
 | "SuperDanny 2":http://blyka.legends-station.com/ | Blyka | Incomplete (but author has other complete games) | GameMaker |
 | "Game Maker Megaman X Engine":http://www.youtube.com/user/Xoediac | Xoediac | Discontinued | GameMaker |
+| "Game Maker Megaman Engine":http://www.youtube.com/user/willfex91| willfex91 | ? | GameMaker |
