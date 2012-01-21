@@ -32,7 +32,23 @@ Because NSF are the native format used on the NES, they are recommended for use 
 
 You need to tell the engine where your NSF files are located, one for music and one for effects. They can be the same file if you like, but you still need both tags.
 
- <NSF>
-     <Music>music\mm5.nsf</Music>
-     <SFX>music\mm5.nsf</SFX>
- </NSF>
+<pre>
+<NSF>
+    <Music>music\music.nsf</Music>
+    <SFX>music\sounds.nsf</SFX>
+</NSF>
+</pre>
+
+Hopefully the above is self-explanatory.
+
+===Starting Point===
+
+To tell the game where to start, use a [[Next Tag]]. I know this seems weird - shouldn't it be called Start? The reason is that this tag is used elsewhere to connect separate game states together, so one state, such as a [[Cutscene|cutscene]], will tell the engine what the Next state is, like a [[Stage|stage]].
+
+ <Next type="Scene" name="Title" />
+
+This particular tag says that the game begins with a cutscene called Title.
+
+==Stage Select==
+
+==Pause Screen==
