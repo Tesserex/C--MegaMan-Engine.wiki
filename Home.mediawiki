@@ -4,10 +4,10 @@ This wiki will mainly be concerned with providing documentation on the usage of 
 
 ==Wiki Contents==
 
-* [[Project File Structure|Project]]
+* [[Project|Project File Structure]]
 
-* [[Game Files|Game]]
+* [[Game|Game Files]]
 
-* [[Maps|Map]]
+* [[Map|Maps]]
 
 * [[Entities]]
