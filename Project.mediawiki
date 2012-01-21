@@ -5,7 +5,7 @@ The engine tries to let you control your own file names and folder structure wit
 ==The game.xml File==
 ''Main Page: [[Main Project File]].''
 
-The main file provides a starting point for the project. This is the file that will be selected from the engine to run your game. It contains some global declarations, such as the screen size for your game, and where the [[Music and Sound|music and sound]] files are located. It also specifies which [[Stage|stages]] your game contains, a starting point, and the [[Stage Select]] and [[Pause Screen]] definitions. Finally, it contains a list of other files to be included in the project, such as [[Entity|entity]] and [[Cutscene|cutscene]] definitions.
+The main file provides a starting point for the project. This is the file that will be selected from the engine to run your game. It contains some global declarations, such as the screen size for your game, and where the [[Music and Sound|music and sound]] files are located. It also specifies which [[Stage|stages]] your game contains, a starting point, and the [[Main Project File#Stage Select|Stage Select]] and [[Main Project File#Pause Screen|Pause Screen]] definitions. Finally, it contains a list of other files to be included in the project, such as [[Entity|entity]] and [[Cutscene|cutscene]] definitions.
 
 ==Map Files (Stages)==
 ''Main Page: [[Stage]].''
