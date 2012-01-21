@@ -1,0 +1,17 @@
+A '''project''' is a collection of files that serve as a single game as a whole. If you wanted to use the engine to make your own fan game, that would be a single project. A project only needs one file to function, although it wouldn't do much.
+
+The engine tries to let you control your own file names and folder structure within the project. By convention, the main file will be called <tt>game.xml</tt>. Most of the non-resource files in the project are XML files.
+
+==The game.xml File==
+''Main Page: [[Main Project File]].''
+
+The main file provides a starting point for the project. This is the file that will be selected from the engine to run your game. It contains some global declarations, such as the screen size for your game, and where the [[Music and Sound|music and sound]] files are located. It also specifies which [[Stage|stages]] your game contains, a starting point, and the [[Stage Select]] and [[Pause Screen]] definitions. Finally, it contains a list of other files to be included in the project, such as [[Entity|entity]] and [[Cutscene|cutscene]] definitions.
+
+==Map Files (Stages)==
+''Main Page: [[Stage]].''
+
+==Entities==
+''Main Page: [[Entity]].''
+
+==Cutscenes==
+''Main Page: [[Cutscene]].''
