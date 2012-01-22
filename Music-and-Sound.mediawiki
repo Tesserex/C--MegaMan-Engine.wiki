@@ -16,12 +16,10 @@ This says that track 14 of the NSF file should be used. It should be obvious tha
 
 In order to support an intro section and a loop section in non-NSF audio, the tag is more complex.
 
-<pre>
-<Music>
-    <Intro>music\Sparkman-intro.wav</Intro> 
-    <Loop>music\Sparkman-loop.wav</Loop> 
-</Music>
-</pre>
+ <Music>
+     <Intro>music\Sparkman-intro.wav</Intro> 
+     <Loop>music\Sparkman-loop.wav</Loop> 
+ </Music>
 
 The file specified inside the Intro tag will be played once, and immediately followed by the file in the Loop tag, which repeats infinitely. Making the transition and loop sound clean is your responsibility.
 
@@ -35,14 +33,12 @@ Sounds must be contained within a single <code>Sounds</code> tag. Because there 
 
 ====NSF====
 
-<pre>
-<Sounds>
-    <Sound name="Life" track="37" priority="1" />
-    <Sound name="MeterTick" track="39" priority="2" loop="true" />
-    <Sound name="MMDeath" track="30" priority="3" />
-    <Sound name="pause" track="42" priority="4"/>
-</Sounds>
-</pre>
+ <Sounds>
+     <Sound name="Life" track="37" priority="1" />
+     <Sound name="MeterTick" track="39" priority="2" loop="true" />
+     <Sound name="MMDeath" track="30" priority="3" />
+     <Sound name="pause" track="42" priority="4"/>
+ </Sounds>
 
 {|
 ! Attribute !! Required? !! Type !! Description
