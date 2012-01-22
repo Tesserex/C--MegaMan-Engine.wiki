@@ -68,14 +68,13 @@ The Tilesheet tag must precede any sprites that use it. It is only usable in som
 
 Suppose we want to define the sprite for Mega Man standing still. Because he can change colors when changing weapons, we need several palletes. Part of the definition may look like this:
 
-<pre>
-<Tilesheet pallete="Default">/images/megaman_normal.png</Tilesheet>
-<Tilesheet pallete="Metal">/images/megaman_metal.png</Tilesheet>
-<Tilesheet pallete="Bubble">/images/megaman_bubble.png</Tilesheet>
-<Sprite name="Standing" width="32" height="24">
-    <Hotspot x="16" y="12" />
-    <Frame x="0" y="0" duration="140" />
-    <Frame x="32" y="0" duration="10" />
-</Sprite>
-</pre>
+ <Tilesheet pallete="Default">/images/megaman_normal.png</Tilesheet>
+ <Tilesheet pallete="Metal">/images/megaman_metal.png</Tilesheet>
+ <Tilesheet pallete="Bubble">/images/megaman_bubble.png</Tilesheet>
+ <Sprite name="Standing" width="32" height="24">
+     <Hotspot x="16" y="12" />
+     <Frame x="0" y="0" duration="140" />
+     <Frame x="32" y="0" duration="10" />
+ </Sprite>
+
 This definition will cause our Standing sprite to be loaded from each of the three tilesheets.
