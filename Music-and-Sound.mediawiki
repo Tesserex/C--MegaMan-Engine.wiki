@@ -63,3 +63,9 @@ The definitions for non-NSF sounds are almost identical to the above, with two e
 # Priority isn't used, the attribute will be ignored.
 
 ==Usage==
+
+Calling a sound takes one short tag.
+
+ <Sound name="EnemyHurt" />
+
+That is all.
