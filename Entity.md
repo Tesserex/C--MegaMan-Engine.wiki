@@ -67,17 +67,17 @@ A component-based system is a way of constructing entities as a collection of sm
 
 ##List of Components
 
-* [[Collision|Collision Component]]
-* [[Input|Input Component]]
-* [[Health|Health Component]]
-* [[Ladder|Ladder Component]]
-* [[Movement|Movement Component]]
-* [[Position|Position Component]]
-* [[Sound|Sound Component]]
-* [[Sprite|Sprite Component]]
-* [[State|State Component]]
-* [[Timer|Timer Component]]
-* [[Weapon|Weapon Component]]
+* [[Collision|Collision Component]] - Gives entities the abilities to collide with each other and the environment. This component can also be used for sending messages between entities.
+* [[Input|Input Component]] - Allows entities to accept input from the player. Mainly used by Mega Man, but can have other uses.
+* [[Health|Health Component]] - Gives an entity health, allowing it to take damage and be killed. Also controls health bars.
+* [[Ladder|Ladder Component]] - Allows an entity to climb ladders.
+* [[Movement|Movement Component]] - Allows an entity to move.
+* [[Position|Position Component]] - Specifies a position on the screen. This component usually isn't specified explicitly in the entity definition.
+* [[Sound|Music and Sound]] - Allows an entity to play sounds. To use this component, just specify the sound to play.
+* [[Sprite|Sprite Component]] - Describes the entity's appearance using [[sprites|sprite]].
+* [[State|State Component]] - Controls the entity's behavior. Think of this as the AI.
+* [[Timer|Timer Component]] - Allows you to set timers, which can be used in the state component.
+* [[Weapon|Weapon Component]] - Pretty much just for Mega Man. Gives him weapons and controls their ammo bars.
 
 ##Additional Tags
 
