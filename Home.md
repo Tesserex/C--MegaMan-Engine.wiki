@@ -2,12 +2,10 @@ This goal of this project is to create an engine capable of faithfully recreatin
 
 This wiki will mainly be concerned with providing documentation on the usage of the engine and its XML based system.
 
-==Wiki Contents==
+##Some Helpful Links
 
-* [[Project|Project File Structure]]
+* [[Project Structure|Project]]
 
-* [[Game|Game Files]]
+* [[Stages|Stage]]
 
-* [[Map|Maps]]
-
-* [[Entities]]
+* [[Entities|Entity]]
