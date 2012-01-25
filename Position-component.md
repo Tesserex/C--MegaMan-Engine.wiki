@@ -11,13 +11,9 @@ The `persistoffscreen` attribute tells the entity to not be deleted when it goes
 
 Remember that this whole tag is optional for initialization, because the Position component will still be created if needed without being explicitly declared.
 
-##Commands
+##X and Y Tags
 
-Inside the position tag, there are a number of command tags you can place to set or alter the entity's position. They can be used at the highest level of a state, in which case they will be evaluated when the state begins, or they can be used inside a [[function]] or effect.
-
-###X and Y Tags
-
-There are two matching tags that you can use to set or adjust position.
+Inside the position tag, there are two matching tags that you can use to set or alter the entity's position. They can be used at the highest level of a state, in which case they will be evaluated when the state begins, or they can be used inside a [[function]] or effect.
 ```
 <Position>
     <X base="Inherit" offset="8" direction="Inherit" />
