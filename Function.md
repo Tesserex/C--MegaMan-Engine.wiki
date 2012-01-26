@@ -33,10 +33,35 @@ Additionally, the Spawn tag can contain `X` and `Y` tags within it, which functi
 
 ###Trigger
 
-Please see the page about [[Triggers|Trigger]] for information.
+You'll find most of the information you need on the [[Triggers|Trigger]] page.
+
+You will also notice that triggers contain effects, which are basically functions. So yes, you could nest them if you want. But I've never run into any situation where you would want to do that.
 
 ###Component Commands
 
 You can insert any commands that would affect a component here as well, such as [[collision|Collision Component]] and [[movement|Movement Component]]. Just remember they still need to be wrapped with the name of the component, with the exception of [[sound effects|music and sound]], which only require a `Sound` tag to use.
 
 ###Func
+
+The Func tag is confusingly named, but its purpose is to call an actual function within the engine itself. These are useful for performing more complex, specific tasks. The only engine functions you can call are those within an entity component. 
+
+While these tasks could easily have been written to use an XML tag like everything else, there's a good reason they are this way: the available methods match exactly the ones that can be used in a trigger condition. So if you're going to access them there, you might as well use them here too.
+
+See the [[Available Engine Methods]] page for the full list.
+
+An example:
+```
+<Func>Health.Add(20)</Func>
+```
+Simple, right?
+
+##Usage
+
+To add to the confusion described above, the tag for executing your XML functions is `Call`. It has no attributes, and takes your function's name as its content:
+```
+<Death>
+    <Call>EnemyDeath</Call>
+</Death>
+```
+
+This particular example is used in enemies, who all act the same way when they die. "EnemyDeath" is the function given at the top of this page. The `Death` tag is described on the [[Entity]] page.
