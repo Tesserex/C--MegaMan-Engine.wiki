@@ -8,9 +8,15 @@ Functions must go in their own file, because they need to be contained in a top 
     <Function name="EnemyDeath">
         <Spawn name="DeathPop" />
         <Sound name="EnemyDeath" />
-		<Trigger condition="Random &lt; 0.1"><Effect><Spawn name="SmallHealth" /></Effect></Trigger>
-		<Trigger condition="Random >= 0.1 And Random &lt; 0.2"><Effect><Spawn name="SmallBolt" /></Effect></Trigger>
-		<Trigger condition="Random >= 0.2 And Random &lt; 0.25"><Effect><Spawn name="BigHealth" /></Effect></Trigger>
+        <Trigger condition="Random &lt; 0.1">
+            <Effect><Spawn name="SmallHealth" /></Effect>
+        </Trigger>
+        <Trigger condition="Random >= 0.1 And Random &lt; 0.2">
+            <Effect><Spawn name="SmallBolt" /></Effect>
+        </Trigger>
+        <Trigger condition="Random >= 0.2 And Random &lt; 0.25">
+            <Effect><Spawn name="BigHealth" /></Effect>
+        </Trigger>
     </Function>
 </Functions>
 ```
